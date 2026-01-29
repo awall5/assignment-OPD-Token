@@ -1,0 +1,13 @@
+{
+  "name": "opd-token-engine",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "simulate": "node simulate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
